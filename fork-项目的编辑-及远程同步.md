@@ -1,5 +1,3 @@
-git remote add base git@github.com:algorithm001/algorithm.git
+git fetch git@github.com:algorithm001/algorithm.git
 
-git pull base master 
-
-git checkout base/master
+git checkout FETCH_HEAD -b master 覆盖到指定版本 
